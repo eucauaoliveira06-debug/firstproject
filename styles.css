@@ -1,0 +1,102 @@
+/*  GRANDES PROJETOS E EMPRESAS
+-COMO COMEÇAR DO JEITO CERTO 
+CSS - * TUDO
+ */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background-image: url('img/mapa.jpg');
+    background-size: cover;
+    /* tamanho do fundo*/
+    background-position: center;
+    height: 100vh;
+    /* altura*/
+    display: flex;
+    /* MOSTRAR / FELXIVEL*/
+    align-items: center;
+    justify-content: center;
+}
+
+.caixa-maior {
+    background-color: #000000f2;
+    width: 600px;
+    border-radius: 25px;
+    /* arredondar a bordar*/
+
+
+    padding: 15px;
+    /* espaçamento interno*/
+
+}
+
+.input-texto {
+
+
+    width: 100px;
+    height: 90px;
+    border: none;
+    outline: none;
+    /* borda quando clico nele*/
+    background-color: #ffffff1a;
+    border-radius: 15px;
+    color: #ffffff;
+    /* cor do texto*/
+    font-size: 16px;
+    padding: 30px;
+
+}
+
+.idioma {
+
+    width: 100%;
+    border: none;
+    border-radius: 20px;
+    outline: none;
+    padding: 15px;
+    background-color: #3a3a3aa8;
+    color: #ffffff
+}
+
+button {
+
+    border: none;
+    padding: 15px;
+    background-color: #ffffff1a;
+    border-radius: 50%;
+    cursor: pointer;
+
+}
+
+.controle {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    /* espacamento*/
+    margin-top: 20px;
+    margin-bottom: 20px;
+    color: #000000f2;
+}
+
+.resultado {
+    padding: 15px;
+    background-color: #ffffff1a;
+    border-radius: 15px;
+}
+
+.titulo-traducao {
+    color: #ffffff99;
+    font-size: 15px;
+    margin-bottom: 10px;
+
+}
+
+.traducao {
+    color: #ffffffff;
+    font-size: 18px;
+
+}
